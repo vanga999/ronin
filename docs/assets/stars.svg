@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title description">
   <title id="title">GitHub Star History for vanga999/ronin</title>
-  <desc id="description">110 daily data points; latest total is 1 star.</desc>
+  <desc id="description">111 daily data points; latest total is 1 star.</desc>
   <style>
     .background { fill: #fbfaf5; }
     .title { fill: #16261f; font: 600 21px -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; }
@@ -23,337 +23,340 @@
     <text x="60" y="189.0" text-anchor="end" class="axis">1</text>
     <line x1="74" y1="296.0" x2="928" y2="296.0" class="grid" />
     <text x="60" y="300.0" text-anchor="end" class="axis">0</text>
-  <polyline points="74.0,185.0 81.8,185.0 89.7,185.0 97.5,185.0 105.3,185.0 113.2,185.0 121.0,185.0 128.8,185.0 136.7,185.0 144.5,185.0 152.3,185.0 160.2,185.0 168.0,185.0 175.9,185.0 183.7,185.0 191.5,185.0 199.4,185.0 207.2,185.0 215.0,185.0 222.9,185.0 230.7,185.0 238.5,185.0 246.4,185.0 254.2,185.0 262.0,185.0 269.9,185.0 277.7,185.0 285.5,185.0 293.4,185.0 301.2,185.0 309.0,185.0 316.9,185.0 324.7,185.0 332.6,185.0 340.4,185.0 348.2,185.0 356.1,185.0 363.9,185.0 371.7,185.0 379.6,185.0 387.4,185.0 395.2,185.0 403.1,185.0 410.9,185.0 418.7,185.0 426.6,185.0 434.4,185.0 442.2,185.0 450.1,185.0 457.9,185.0 465.7,185.0 473.6,185.0 481.4,185.0 489.2,185.0 497.1,185.0 504.9,185.0 512.8,185.0 520.6,185.0 528.4,185.0 536.3,185.0 544.1,185.0 551.9,185.0 559.8,185.0 567.6,185.0 575.4,185.0 583.3,185.0 591.1,185.0 598.9,185.0 606.8,185.0 614.6,185.0 622.4,185.0 630.3,185.0 638.1,185.0 645.9,185.0 653.8,185.0 661.6,185.0 669.4,185.0 677.3,185.0 685.1,185.0 693.0,185.0 700.8,185.0 708.6,185.0 716.5,185.0 724.3,185.0 732.1,185.0 740.0,185.0 747.8,185.0 755.6,185.0 763.5,185.0 771.3,185.0 779.1,185.0 787.0,185.0 794.8,185.0 802.6,185.0 810.5,185.0 818.3,185.0 826.1,185.0 834.0,185.0 841.8,185.0 849.7,185.0 857.5,185.0 865.3,185.0 873.2,185.0 881.0,185.0 888.8,185.0 896.7,185.0 904.5,185.0 912.3,185.0 920.2,185.0 928.0,185.0" class="line" />
+  <polyline points="74.0,185.0 81.8,185.0 89.5,185.0 97.3,185.0 105.1,185.0 112.8,185.0 120.6,185.0 128.3,185.0 136.1,185.0 143.9,185.0 151.6,185.0 159.4,185.0 167.2,185.0 174.9,185.0 182.7,185.0 190.5,185.0 198.2,185.0 206.0,185.0 213.7,185.0 221.5,185.0 229.3,185.0 237.0,185.0 244.8,185.0 252.6,185.0 260.3,185.0 268.1,185.0 275.9,185.0 283.6,185.0 291.4,185.0 299.1,185.0 306.9,185.0 314.7,185.0 322.4,185.0 330.2,185.0 338.0,185.0 345.7,185.0 353.5,185.0 361.3,185.0 369.0,185.0 376.8,185.0 384.5,185.0 392.3,185.0 400.1,185.0 407.8,185.0 415.6,185.0 423.4,185.0 431.1,185.0 438.9,185.0 446.7,185.0 454.4,185.0 462.2,185.0 469.9,185.0 477.7,185.0 485.5,185.0 493.2,185.0 501.0,185.0 508.8,185.0 516.5,185.0 524.3,185.0 532.1,185.0 539.8,185.0 547.6,185.0 555.3,185.0 563.1,185.0 570.9,185.0 578.6,185.0 586.4,185.0 594.2,185.0 601.9,185.0 609.7,185.0 617.5,185.0 625.2,185.0 633.0,185.0 640.7,185.0 648.5,185.0 656.3,185.0 664.0,185.0 671.8,185.0 679.6,185.0 687.3,185.0 695.1,185.0 702.9,185.0 710.6,185.0 718.4,185.0 726.1,185.0 733.9,185.0 741.7,185.0 749.4,185.0 757.2,185.0 765.0,185.0 772.7,185.0 780.5,185.0 788.3,185.0 796.0,185.0 803.8,185.0 811.5,185.0 819.3,185.0 827.1,185.0 834.8,185.0 842.6,185.0 850.4,185.0 858.1,185.0 865.9,185.0 873.7,185.0 881.4,185.0 889.2,185.0 896.9,185.0 904.7,185.0 912.5,185.0 920.2,185.0 928.0,185.0" class="line" />
   <circle cx="74.0" cy="185.0" r="2.5" class="point">
       <title>2026-08-16 · 1 star</title>
     </circle>
     <circle cx="81.8" cy="185.0" r="2.5" class="point">
       <title>2026-08-17 · 1 star</title>
     </circle>
-    <circle cx="89.7" cy="185.0" r="2.5" class="point">
+    <circle cx="89.5" cy="185.0" r="2.5" class="point">
       <title>2026-08-18 · 1 star</title>
     </circle>
-    <circle cx="97.5" cy="185.0" r="2.5" class="point">
+    <circle cx="97.3" cy="185.0" r="2.5" class="point">
       <title>2026-08-19 · 1 star</title>
     </circle>
-    <circle cx="105.3" cy="185.0" r="2.5" class="point">
+    <circle cx="105.1" cy="185.0" r="2.5" class="point">
       <title>2026-08-20 · 1 star</title>
     </circle>
-    <circle cx="113.2" cy="185.0" r="2.5" class="point">
+    <circle cx="112.8" cy="185.0" r="2.5" class="point">
       <title>2026-08-21 · 1 star</title>
     </circle>
-    <circle cx="121.0" cy="185.0" r="2.5" class="point">
+    <circle cx="120.6" cy="185.0" r="2.5" class="point">
       <title>2026-08-22 · 1 star</title>
     </circle>
-    <circle cx="128.8" cy="185.0" r="2.5" class="point">
+    <circle cx="128.3" cy="185.0" r="2.5" class="point">
       <title>2026-08-23 · 1 star</title>
     </circle>
-    <circle cx="136.7" cy="185.0" r="2.5" class="point">
+    <circle cx="136.1" cy="185.0" r="2.5" class="point">
       <title>2026-08-24 · 1 star</title>
     </circle>
-    <circle cx="144.5" cy="185.0" r="2.5" class="point">
+    <circle cx="143.9" cy="185.0" r="2.5" class="point">
       <title>2026-08-25 · 1 star</title>
     </circle>
-    <circle cx="152.3" cy="185.0" r="2.5" class="point">
+    <circle cx="151.6" cy="185.0" r="2.5" class="point">
       <title>2026-08-26 · 1 star</title>
     </circle>
-    <circle cx="160.2" cy="185.0" r="2.5" class="point">
+    <circle cx="159.4" cy="185.0" r="2.5" class="point">
       <title>2026-08-27 · 1 star</title>
     </circle>
-    <circle cx="168.0" cy="185.0" r="2.5" class="point">
+    <circle cx="167.2" cy="185.0" r="2.5" class="point">
       <title>2026-08-28 · 1 star</title>
     </circle>
-    <circle cx="175.9" cy="185.0" r="2.5" class="point">
+    <circle cx="174.9" cy="185.0" r="2.5" class="point">
       <title>2026-08-29 · 1 star</title>
     </circle>
-    <circle cx="183.7" cy="185.0" r="2.5" class="point">
+    <circle cx="182.7" cy="185.0" r="2.5" class="point">
       <title>2026-08-30 · 1 star</title>
     </circle>
-    <circle cx="191.5" cy="185.0" r="2.5" class="point">
+    <circle cx="190.5" cy="185.0" r="2.5" class="point">
       <title>2026-08-31 · 1 star</title>
     </circle>
-    <circle cx="199.4" cy="185.0" r="2.5" class="point">
+    <circle cx="198.2" cy="185.0" r="2.5" class="point">
       <title>2026-09-01 · 1 star</title>
     </circle>
-    <circle cx="207.2" cy="185.0" r="2.5" class="point">
+    <circle cx="206.0" cy="185.0" r="2.5" class="point">
       <title>2026-09-02 · 1 star</title>
     </circle>
-    <circle cx="215.0" cy="185.0" r="2.5" class="point">
+    <circle cx="213.7" cy="185.0" r="2.5" class="point">
       <title>2026-09-03 · 1 star</title>
     </circle>
-    <circle cx="222.9" cy="185.0" r="2.5" class="point">
+    <circle cx="221.5" cy="185.0" r="2.5" class="point">
       <title>2026-09-04 · 1 star</title>
     </circle>
-    <circle cx="230.7" cy="185.0" r="2.5" class="point">
+    <circle cx="229.3" cy="185.0" r="2.5" class="point">
       <title>2026-09-05 · 1 star</title>
     </circle>
-    <circle cx="238.5" cy="185.0" r="2.5" class="point">
+    <circle cx="237.0" cy="185.0" r="2.5" class="point">
       <title>2026-09-06 · 1 star</title>
     </circle>
-    <circle cx="246.4" cy="185.0" r="2.5" class="point">
+    <circle cx="244.8" cy="185.0" r="2.5" class="point">
       <title>2026-09-07 · 1 star</title>
     </circle>
-    <circle cx="254.2" cy="185.0" r="2.5" class="point">
+    <circle cx="252.6" cy="185.0" r="2.5" class="point">
       <title>2026-09-08 · 1 star</title>
     </circle>
-    <circle cx="262.0" cy="185.0" r="2.5" class="point">
+    <circle cx="260.3" cy="185.0" r="2.5" class="point">
       <title>2026-09-09 · 1 star</title>
     </circle>
-    <circle cx="269.9" cy="185.0" r="2.5" class="point">
+    <circle cx="268.1" cy="185.0" r="2.5" class="point">
       <title>2026-09-10 · 1 star</title>
     </circle>
-    <circle cx="277.7" cy="185.0" r="2.5" class="point">
+    <circle cx="275.9" cy="185.0" r="2.5" class="point">
       <title>2026-09-11 · 1 star</title>
     </circle>
-    <circle cx="285.5" cy="185.0" r="2.5" class="point">
+    <circle cx="283.6" cy="185.0" r="2.5" class="point">
       <title>2026-09-12 · 1 star</title>
     </circle>
-    <circle cx="293.4" cy="185.0" r="2.5" class="point">
+    <circle cx="291.4" cy="185.0" r="2.5" class="point">
       <title>2026-09-13 · 1 star</title>
     </circle>
-    <circle cx="301.2" cy="185.0" r="2.5" class="point">
+    <circle cx="299.1" cy="185.0" r="2.5" class="point">
       <title>2026-09-14 · 1 star</title>
     </circle>
-    <circle cx="309.0" cy="185.0" r="2.5" class="point">
+    <circle cx="306.9" cy="185.0" r="2.5" class="point">
       <title>2026-09-15 · 1 star</title>
     </circle>
-    <circle cx="316.9" cy="185.0" r="2.5" class="point">
+    <circle cx="314.7" cy="185.0" r="2.5" class="point">
       <title>2026-09-16 · 1 star</title>
     </circle>
-    <circle cx="324.7" cy="185.0" r="2.5" class="point">
+    <circle cx="322.4" cy="185.0" r="2.5" class="point">
       <title>2026-09-17 · 1 star</title>
     </circle>
-    <circle cx="332.6" cy="185.0" r="2.5" class="point">
+    <circle cx="330.2" cy="185.0" r="2.5" class="point">
       <title>2026-09-18 · 1 star</title>
     </circle>
-    <circle cx="340.4" cy="185.0" r="2.5" class="point">
+    <circle cx="338.0" cy="185.0" r="2.5" class="point">
       <title>2026-09-19 · 1 star</title>
     </circle>
-    <circle cx="348.2" cy="185.0" r="2.5" class="point">
+    <circle cx="345.7" cy="185.0" r="2.5" class="point">
       <title>2026-09-20 · 1 star</title>
     </circle>
-    <circle cx="356.1" cy="185.0" r="2.5" class="point">
+    <circle cx="353.5" cy="185.0" r="2.5" class="point">
       <title>2026-09-21 · 1 star</title>
     </circle>
-    <circle cx="363.9" cy="185.0" r="2.5" class="point">
+    <circle cx="361.3" cy="185.0" r="2.5" class="point">
       <title>2026-09-22 · 1 star</title>
     </circle>
-    <circle cx="371.7" cy="185.0" r="2.5" class="point">
+    <circle cx="369.0" cy="185.0" r="2.5" class="point">
       <title>2026-09-23 · 1 star</title>
     </circle>
-    <circle cx="379.6" cy="185.0" r="2.5" class="point">
+    <circle cx="376.8" cy="185.0" r="2.5" class="point">
       <title>2026-09-24 · 1 star</title>
     </circle>
-    <circle cx="387.4" cy="185.0" r="2.5" class="point">
+    <circle cx="384.5" cy="185.0" r="2.5" class="point">
       <title>2026-09-25 · 1 star</title>
     </circle>
-    <circle cx="395.2" cy="185.0" r="2.5" class="point">
+    <circle cx="392.3" cy="185.0" r="2.5" class="point">
       <title>2026-09-26 · 1 star</title>
     </circle>
-    <circle cx="403.1" cy="185.0" r="2.5" class="point">
+    <circle cx="400.1" cy="185.0" r="2.5" class="point">
       <title>2026-09-27 · 1 star</title>
     </circle>
-    <circle cx="410.9" cy="185.0" r="2.5" class="point">
+    <circle cx="407.8" cy="185.0" r="2.5" class="point">
       <title>2026-09-28 · 1 star</title>
     </circle>
-    <circle cx="418.7" cy="185.0" r="2.5" class="point">
+    <circle cx="415.6" cy="185.0" r="2.5" class="point">
       <title>2026-09-29 · 1 star</title>
     </circle>
-    <circle cx="426.6" cy="185.0" r="2.5" class="point">
+    <circle cx="423.4" cy="185.0" r="2.5" class="point">
       <title>2026-09-30 · 1 star</title>
     </circle>
-    <circle cx="434.4" cy="185.0" r="2.5" class="point">
+    <circle cx="431.1" cy="185.0" r="2.5" class="point">
       <title>2026-10-01 · 1 star</title>
     </circle>
-    <circle cx="442.2" cy="185.0" r="2.5" class="point">
+    <circle cx="438.9" cy="185.0" r="2.5" class="point">
       <title>2026-10-02 · 1 star</title>
     </circle>
-    <circle cx="450.1" cy="185.0" r="2.5" class="point">
+    <circle cx="446.7" cy="185.0" r="2.5" class="point">
       <title>2026-10-03 · 1 star</title>
     </circle>
-    <circle cx="457.9" cy="185.0" r="2.5" class="point">
+    <circle cx="454.4" cy="185.0" r="2.5" class="point">
       <title>2026-10-04 · 1 star</title>
     </circle>
-    <circle cx="465.7" cy="185.0" r="2.5" class="point">
+    <circle cx="462.2" cy="185.0" r="2.5" class="point">
       <title>2026-10-05 · 1 star</title>
     </circle>
-    <circle cx="473.6" cy="185.0" r="2.5" class="point">
+    <circle cx="469.9" cy="185.0" r="2.5" class="point">
       <title>2026-10-06 · 1 star</title>
     </circle>
-    <circle cx="481.4" cy="185.0" r="2.5" class="point">
+    <circle cx="477.7" cy="185.0" r="2.5" class="point">
       <title>2026-10-07 · 1 star</title>
     </circle>
-    <circle cx="489.2" cy="185.0" r="2.5" class="point">
+    <circle cx="485.5" cy="185.0" r="2.5" class="point">
       <title>2026-10-08 · 1 star</title>
     </circle>
-    <circle cx="497.1" cy="185.0" r="2.5" class="point">
+    <circle cx="493.2" cy="185.0" r="2.5" class="point">
       <title>2026-10-09 · 1 star</title>
     </circle>
-    <circle cx="504.9" cy="185.0" r="2.5" class="point">
+    <circle cx="501.0" cy="185.0" r="2.5" class="point">
       <title>2026-10-10 · 1 star</title>
     </circle>
-    <circle cx="512.8" cy="185.0" r="2.5" class="point">
+    <circle cx="508.8" cy="185.0" r="2.5" class="point">
       <title>2026-10-11 · 1 star</title>
     </circle>
-    <circle cx="520.6" cy="185.0" r="2.5" class="point">
+    <circle cx="516.5" cy="185.0" r="2.5" class="point">
       <title>2026-10-12 · 1 star</title>
     </circle>
-    <circle cx="528.4" cy="185.0" r="2.5" class="point">
+    <circle cx="524.3" cy="185.0" r="2.5" class="point">
       <title>2026-10-13 · 1 star</title>
     </circle>
-    <circle cx="536.3" cy="185.0" r="2.5" class="point">
+    <circle cx="532.1" cy="185.0" r="2.5" class="point">
       <title>2026-10-14 · 1 star</title>
     </circle>
-    <circle cx="544.1" cy="185.0" r="2.5" class="point">
+    <circle cx="539.8" cy="185.0" r="2.5" class="point">
       <title>2026-10-15 · 1 star</title>
     </circle>
-    <circle cx="551.9" cy="185.0" r="2.5" class="point">
+    <circle cx="547.6" cy="185.0" r="2.5" class="point">
       <title>2026-10-16 · 1 star</title>
     </circle>
-    <circle cx="559.8" cy="185.0" r="2.5" class="point">
+    <circle cx="555.3" cy="185.0" r="2.5" class="point">
       <title>2026-10-17 · 1 star</title>
     </circle>
-    <circle cx="567.6" cy="185.0" r="2.5" class="point">
+    <circle cx="563.1" cy="185.0" r="2.5" class="point">
       <title>2026-10-18 · 1 star</title>
     </circle>
-    <circle cx="575.4" cy="185.0" r="2.5" class="point">
+    <circle cx="570.9" cy="185.0" r="2.5" class="point">
       <title>2026-10-19 · 1 star</title>
     </circle>
-    <circle cx="583.3" cy="185.0" r="2.5" class="point">
+    <circle cx="578.6" cy="185.0" r="2.5" class="point">
       <title>2026-10-20 · 1 star</title>
     </circle>
-    <circle cx="591.1" cy="185.0" r="2.5" class="point">
+    <circle cx="586.4" cy="185.0" r="2.5" class="point">
       <title>2026-10-21 · 1 star</title>
     </circle>
-    <circle cx="598.9" cy="185.0" r="2.5" class="point">
+    <circle cx="594.2" cy="185.0" r="2.5" class="point">
       <title>2026-10-22 · 1 star</title>
     </circle>
-    <circle cx="606.8" cy="185.0" r="2.5" class="point">
+    <circle cx="601.9" cy="185.0" r="2.5" class="point">
       <title>2026-10-23 · 1 star</title>
     </circle>
-    <circle cx="614.6" cy="185.0" r="2.5" class="point">
+    <circle cx="609.7" cy="185.0" r="2.5" class="point">
       <title>2026-10-24 · 1 star</title>
     </circle>
-    <circle cx="622.4" cy="185.0" r="2.5" class="point">
+    <circle cx="617.5" cy="185.0" r="2.5" class="point">
       <title>2026-10-25 · 1 star</title>
     </circle>
-    <circle cx="630.3" cy="185.0" r="2.5" class="point">
+    <circle cx="625.2" cy="185.0" r="2.5" class="point">
       <title>2026-10-26 · 1 star</title>
     </circle>
-    <circle cx="638.1" cy="185.0" r="2.5" class="point">
+    <circle cx="633.0" cy="185.0" r="2.5" class="point">
       <title>2026-10-27 · 1 star</title>
     </circle>
-    <circle cx="645.9" cy="185.0" r="2.5" class="point">
+    <circle cx="640.7" cy="185.0" r="2.5" class="point">
       <title>2026-10-28 · 1 star</title>
     </circle>
-    <circle cx="653.8" cy="185.0" r="2.5" class="point">
+    <circle cx="648.5" cy="185.0" r="2.5" class="point">
       <title>2026-10-29 · 1 star</title>
     </circle>
-    <circle cx="661.6" cy="185.0" r="2.5" class="point">
+    <circle cx="656.3" cy="185.0" r="2.5" class="point">
       <title>2026-10-30 · 1 star</title>
     </circle>
-    <circle cx="669.4" cy="185.0" r="2.5" class="point">
+    <circle cx="664.0" cy="185.0" r="2.5" class="point">
       <title>2026-10-31 · 1 star</title>
     </circle>
-    <circle cx="677.3" cy="185.0" r="2.5" class="point">
+    <circle cx="671.8" cy="185.0" r="2.5" class="point">
       <title>2026-11-01 · 1 star</title>
     </circle>
-    <circle cx="685.1" cy="185.0" r="2.5" class="point">
+    <circle cx="679.6" cy="185.0" r="2.5" class="point">
       <title>2026-11-02 · 1 star</title>
     </circle>
-    <circle cx="693.0" cy="185.0" r="2.5" class="point">
+    <circle cx="687.3" cy="185.0" r="2.5" class="point">
       <title>2026-11-03 · 1 star</title>
     </circle>
-    <circle cx="700.8" cy="185.0" r="2.5" class="point">
+    <circle cx="695.1" cy="185.0" r="2.5" class="point">
       <title>2026-11-04 · 1 star</title>
     </circle>
-    <circle cx="708.6" cy="185.0" r="2.5" class="point">
+    <circle cx="702.9" cy="185.0" r="2.5" class="point">
       <title>2026-11-05 · 1 star</title>
     </circle>
-    <circle cx="716.5" cy="185.0" r="2.5" class="point">
+    <circle cx="710.6" cy="185.0" r="2.5" class="point">
       <title>2026-11-06 · 1 star</title>
     </circle>
-    <circle cx="724.3" cy="185.0" r="2.5" class="point">
+    <circle cx="718.4" cy="185.0" r="2.5" class="point">
       <title>2026-11-07 · 1 star</title>
     </circle>
-    <circle cx="732.1" cy="185.0" r="2.5" class="point">
+    <circle cx="726.1" cy="185.0" r="2.5" class="point">
       <title>2026-11-08 · 1 star</title>
     </circle>
-    <circle cx="740.0" cy="185.0" r="2.5" class="point">
+    <circle cx="733.9" cy="185.0" r="2.5" class="point">
       <title>2026-11-09 · 1 star</title>
     </circle>
-    <circle cx="747.8" cy="185.0" r="2.5" class="point">
+    <circle cx="741.7" cy="185.0" r="2.5" class="point">
       <title>2026-11-10 · 1 star</title>
     </circle>
-    <circle cx="755.6" cy="185.0" r="2.5" class="point">
+    <circle cx="749.4" cy="185.0" r="2.5" class="point">
       <title>2026-11-11 · 1 star</title>
     </circle>
-    <circle cx="763.5" cy="185.0" r="2.5" class="point">
+    <circle cx="757.2" cy="185.0" r="2.5" class="point">
       <title>2026-11-12 · 1 star</title>
     </circle>
-    <circle cx="771.3" cy="185.0" r="2.5" class="point">
+    <circle cx="765.0" cy="185.0" r="2.5" class="point">
       <title>2026-11-13 · 1 star</title>
     </circle>
-    <circle cx="779.1" cy="185.0" r="2.5" class="point">
+    <circle cx="772.7" cy="185.0" r="2.5" class="point">
       <title>2026-11-14 · 1 star</title>
     </circle>
-    <circle cx="787.0" cy="185.0" r="2.5" class="point">
+    <circle cx="780.5" cy="185.0" r="2.5" class="point">
       <title>2026-11-15 · 1 star</title>
     </circle>
-    <circle cx="794.8" cy="185.0" r="2.5" class="point">
+    <circle cx="788.3" cy="185.0" r="2.5" class="point">
       <title>2026-11-16 · 1 star</title>
     </circle>
-    <circle cx="802.6" cy="185.0" r="2.5" class="point">
+    <circle cx="796.0" cy="185.0" r="2.5" class="point">
       <title>2026-11-17 · 1 star</title>
     </circle>
-    <circle cx="810.5" cy="185.0" r="2.5" class="point">
+    <circle cx="803.8" cy="185.0" r="2.5" class="point">
       <title>2026-11-18 · 1 star</title>
     </circle>
-    <circle cx="818.3" cy="185.0" r="2.5" class="point">
+    <circle cx="811.5" cy="185.0" r="2.5" class="point">
       <title>2026-11-19 · 1 star</title>
     </circle>
-    <circle cx="826.1" cy="185.0" r="2.5" class="point">
+    <circle cx="819.3" cy="185.0" r="2.5" class="point">
       <title>2026-11-20 · 1 star</title>
     </circle>
-    <circle cx="834.0" cy="185.0" r="2.5" class="point">
+    <circle cx="827.1" cy="185.0" r="2.5" class="point">
       <title>2026-11-21 · 1 star</title>
     </circle>
-    <circle cx="841.8" cy="185.0" r="2.5" class="point">
+    <circle cx="834.8" cy="185.0" r="2.5" class="point">
       <title>2026-11-22 · 1 star</title>
     </circle>
-    <circle cx="849.7" cy="185.0" r="2.5" class="point">
+    <circle cx="842.6" cy="185.0" r="2.5" class="point">
       <title>2026-11-23 · 1 star</title>
     </circle>
-    <circle cx="857.5" cy="185.0" r="2.5" class="point">
+    <circle cx="850.4" cy="185.0" r="2.5" class="point">
       <title>2026-11-24 · 1 star</title>
     </circle>
-    <circle cx="865.3" cy="185.0" r="2.5" class="point">
+    <circle cx="858.1" cy="185.0" r="2.5" class="point">
       <title>2026-11-25 · 1 star</title>
     </circle>
-    <circle cx="873.2" cy="185.0" r="2.5" class="point">
+    <circle cx="865.9" cy="185.0" r="2.5" class="point">
       <title>2026-11-26 · 1 star</title>
     </circle>
-    <circle cx="881.0" cy="185.0" r="2.5" class="point">
+    <circle cx="873.7" cy="185.0" r="2.5" class="point">
       <title>2026-11-27 · 1 star</title>
     </circle>
-    <circle cx="888.8" cy="185.0" r="2.5" class="point">
+    <circle cx="881.4" cy="185.0" r="2.5" class="point">
       <title>2026-11-28 · 1 star</title>
     </circle>
-    <circle cx="896.7" cy="185.0" r="2.5" class="point">
+    <circle cx="889.2" cy="185.0" r="2.5" class="point">
       <title>2026-11-29 · 1 star</title>
     </circle>
-    <circle cx="904.5" cy="185.0" r="2.5" class="point">
+    <circle cx="896.9" cy="185.0" r="2.5" class="point">
       <title>2026-11-30 · 1 star</title>
     </circle>
-    <circle cx="912.3" cy="185.0" r="2.5" class="point">
+    <circle cx="904.7" cy="185.0" r="2.5" class="point">
       <title>2026-12-01 · 1 star</title>
     </circle>
-    <circle cx="920.2" cy="185.0" r="2.5" class="point">
+    <circle cx="912.5" cy="185.0" r="2.5" class="point">
       <title>2026-12-02 · 1 star</title>
     </circle>
-    <circle cx="928.0" cy="185.0" r="2.5" class="point">
+    <circle cx="920.2" cy="185.0" r="2.5" class="point">
       <title>2026-12-04 · 1 star</title>
     </circle>
+    <circle cx="928.0" cy="185.0" r="2.5" class="point">
+      <title>2026-12-05 · 1 star</title>
+    </circle>
   <text x="74" y="338" class="date">2026-08-16</text>
-  <text x="928" y="338" text-anchor="end" class="date">2026-12-04</text>
+  <text x="928" y="338" text-anchor="end" class="date">2026-12-05</text>
 </svg>
